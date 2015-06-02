@@ -1,3 +1,4 @@
+These are the attributes and methods present in the `Cell` object being used in CC3D
 ```
 __class__
 __del__
