@@ -1,7 +1,8 @@
 Welcome to the metastasis wiki!
 
+## CC3DTools Help
 
-# CompuCell3D Help
+## CompuCell3D Help
 
 1. [Cell Attributes and Methods](https://github.com/zafarali/metastasis/wiki/%23CC3D-Cell-Attributes-and-Methods)
 2. [CellList and CellInventory](https://github.com/zafarali/metastasis/wiki/%23CC3D-CellList-and-CellInventory)
