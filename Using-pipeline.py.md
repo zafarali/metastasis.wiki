@@ -77,3 +77,40 @@ Each strategy has the following:
 
 1. `shells` : Shell method picks from the outer most two to the inner most two to compare
 2. `adjacent`: this method picks the adjacent two clusters to compare
+
+
+## Example file for `sampling.json`
+```json
+{
+	"sampling_strategies":[
+		{
+			"method": "circle",
+			"method_parameters":{
+				"x":250,
+				"y":25,
+				"z":0,
+				"theta":1.571,
+				"step_size":50,
+				"steps":10,
+				"cluster_radius":25
+				},
+			"save":["tumor_plot", "1D_plots", "2D_plots", "counter_pickles", "analysis_pickles"],
+			"2D_methodology": ["shells", "adjacent"]
+		},
+		{
+			"method": "rectangle",
+			"method_parameters":{
+				"x":0,
+				"y":0,
+				"z":0,
+				"theta":0,
+				"step_size":25,
+				"steps":20,
+				"edge_lengths": [500, 25]
+			},
+			"save":["tumor_plot", "1D_plots", "2D_plots"],
+			"2D_methodology": ["shells", "adjacent"]
+		}
+	]
+}
+```
