@@ -48,3 +48,9 @@ In addition to the `global` operations defined above, the following are exposed:
 
 ## `sampling.json`
 
+This is a json file with one entry called `sampling_strategies` which holds an array of objects. The simplest file is:
+```json
+{
+"sampling_strategies":[]
+}
+```
