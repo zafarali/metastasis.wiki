@@ -36,3 +36,12 @@ multilineage,save_all,1
 global,sample,1
 ```
 
+### Available options
+
+In addition to the `global` operations defined above, the following are exposed:
+
+1. `spatial_plot,projection,X`, `X=2d or 3d`, sets the projection for our plots (by default it is `2d`)
+2. `spatial_plot,hide_numbers,1', hides numbers from the spatial plot (default is `False`)
+3. `multilineage,save_all,1`, saves the complete lineage tree for each root cell
+3. `multilineage,color_by_branch,1`, colors the spatial plots by the depths of branches for the trees on each root cell
+4. `multilineage,color_by_initial,1` colors the spatial plot by the initial ancestor
