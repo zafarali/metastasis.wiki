@@ -13,8 +13,8 @@ python pipeline.py <FOLDER_OF_SIMULATION>
 2. `finish_cells_*.csv`: the ending positions of the cells
 3. `genomes_*.csv`: the genomes of the cells
 4. `start_cells_*.csv`: the starting position of the cells
-5. `specs.txt`: a comma sperated file containing triples of specifications of what we want run during our pipeline
-6. [optional] `sampling.json` if `global,sample,1` is included in `specs.txt`, this file must be present. It contains sampling strategies of our pipeline.
+5. [`specs.txt`](#specstxt): a comma sperated file containing triples of specifications of what we want run during our pipeline
+6. [optional] [`sampling.json`](#samplingjson) if `global,sample,1` is included in `specs.txt`, this file must be present. It contains sampling strategies of our pipeline.
 
 ## `specs.txt`
 
@@ -45,3 +45,6 @@ In addition to the `global` operations defined above, the following are exposed:
 3. `multilineage,save_all,1`, saves the complete lineage tree for each root cell
 3. `multilineage,color_by_branch,1`, colors the spatial plots by the depths of branches for the trees on each root cell
 4. `multilineage,color_by_initial,1` colors the spatial plot by the initial ancestor
+
+## `sampling.json`
+
