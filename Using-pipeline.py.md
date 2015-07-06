@@ -1,0 +1,38 @@
+`pipeline.py` offers a variety of generic options that can be used to quickly analyze outputs from the `cc3dtools` + CC3D simulation.
+
+## How to run:
+```
+python pipeline.py <FOLDER_OF_SIMULATION>
+```
+
+## Requirements
+
+`<FOLDER_OF_SIMULATION>` must contain the following files:
+
+1.  `division_events_*.csv`: outputs from division events
+2. `finish_cells_*.csv`: the ending positions of the cells
+3. `genomes_*.csv`: the genomes of the cells
+4. `start_cells_*.csv`: the starting position of the cells
+5. `specs.txt`: a comma sperated file containing triples of specifications of what we want run during our pipeline
+6. [optional] `sampling.json` if `global,sample,1` is included in `specs.txt`, this file must be present. It contains sampling strategies of our pipeline.
+
+## `specs.txt`
+
+when the first element of the row is `global` these are global options that will be used to determine following:
+
+1. `global,sample,1` - allows us to run the sampling analysis
+2. `global,multilineage,1` - allows us to run multilineage analyses
+3. `global,spatial_plot,1` - allows us to run space plots
+
+when the first element corresponds to a global name, we can specify the second parameter to be an option for the function. When prefixed with `#` the line is ignored. Example of `specs.txt`
+```
+global,spatial_plot,1
+spatial_plot,hide_numbers,1
+global,multilineage,1
+multilineage,color_by_initial,1
+multilineage,color_by_branch,1
+multilineage,save_all,1
+#multilineage,to_newick,1
+global,sample,1
+```
+
