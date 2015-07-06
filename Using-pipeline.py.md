@@ -48,9 +48,32 @@ In addition to the `global` operations defined above, the following are exposed:
 
 ## `sampling.json`
 
-This is a json file with one entry called `sampling_strategies` which holds an array of objects. The simplest file is:
+This is a `json` file with one entry called `sampling_strategies` which holds an array of objects. The simplest file is:
 ```json
 {
 "sampling_strategies":[]
 }
 ```
+
+Each strategy has the following:
+```json
+{
+"method": "circle|ellipse|rectangle|square|polygon",
+"method_parameters": // parameters as defined by the above methods function calls in PostProcess.sample_*
+"save":[ "tumor_plot", "1D_plots", "2D_plots", "counter_pickles", "analysis_pickles" ],
+"2D_methodology":["shells", "adjacent"]
+}
+```
+
+##### `save`
+
+1. `tumor_plot` : saves the sampling strategy overlayed on the tumor
+2. `1D_plots`: saves the 1D allele frequency diagrams
+3. `2D_plots`: saves the 2D comparative plots (must specify a `2D_methodology` for this to work)
+4. `counter_pickles`: stores the pickles of the counters of each sampling strategy (used for further work in comparisons)
+5. `analysis_pickles`: stores the pickles of the results of the 1D analysis
+
+##### `2D_methodology`
+
+1. `shells` : Shell method picks from the outer most two to the inner most two to compare
+2. `adjacent`: this method picks the adjacent two clusters to compare
