@@ -16,7 +16,7 @@ python pipeline.py <FOLDER_OF_SIMULATION>
 5. [`specs.txt`](#specstxt): a comma sperated file containing triples of specifications of what we want run during our pipeline
 6. [optional] [`sampling.json`](#samplingjson) if `global,sample,1` is included in `specs.txt`, this file must be present. It contains sampling strategies of our pipeline.
 
-To autocreate `specs.txt` and `sampling.json` see (`init`)[#init]
+To autocreate `specs.txt` and `sampling.json` see [`init`](#init)
 
 ## `specs.txt`
 
