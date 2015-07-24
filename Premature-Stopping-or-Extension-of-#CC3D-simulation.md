@@ -1,3 +1,5 @@
+In a `Steppable.step()`:
+
 To stop the simulation:
 ```
 self.stopSimulation()
