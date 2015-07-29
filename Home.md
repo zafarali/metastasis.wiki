@@ -1,6 +1,6 @@
 Welcome to the metastasis wiki!
 
-## [Running simulations/analysis on cluster](https://github.com/zafarali/metastasis/wiki/Using-pipeline.py)
+## [Running simulations/analysis on cluster](https://github.com/zafarali/metastasis/wiki/Running-Simulations-Analysis-on-the-Cluster)
 
 ## CC3DTools Help
 
