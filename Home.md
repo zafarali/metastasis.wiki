@@ -4,7 +4,8 @@ Welcome to the metastasis wiki!
 
 ## CC3DTools Help
 
-1. [Using pipeline.py](https://github.com/zafarali/metastasis/wiki/Using-pipeline.py)
+1. [Using pipeline](https://github.com/zafarali/metastasis/wiki/Using-pipeline.py)
+2. [Using do_tools](https://github.com/zafarali/metastasis/wiki/do_-tools)
 
 ## CompuCell3D Help
 
