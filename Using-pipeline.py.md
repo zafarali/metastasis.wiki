@@ -1,9 +1,10 @@
-`pipeline.py` offers a variety of generic options that can be used to quickly analyze outputs from the `cc3dtools` + CC3D simulation.
+`pipeline` offers a variety of generic options that can be used to quickly analyze outputs from the `cc3dtools` + CC3D simulation.
 
 ## How to run:
 ```
-python pipeline.py <FOLDER_OF_SIMULATION>
+./pipeline <INPUT FOLDER> [<OUTPUT FOLDER>]
 ```
+`<INPUT FOLDER>` contains the files stated in [Requirements](#requirements). The `<OUTPUT FOLDER>` is an optional location to save the output. If not provided, `pipeline` will attempt to create a subdirectory within the `<INPUT FOLDER>`. **(!) In both cases you must NOT include the trailing slashes.**
 
 ## Requirements
 
@@ -122,7 +123,7 @@ Each strategy has the following:
 To initialize default `specs.txt` and `sampling.json` run:
 
 ```
-python pipeline init <FOLDER>
+./pipeline init <FOLDER>
 ```
 
-This will copy the default `sampling.json` and `specs.txt` templates stored in `./pipeline_templates/` to the `<FOLDER>`
+This will copy the default `sampling.json` and `specs.txt` templates stored in `./pipeline_templates/` to the `<FOLDER>`. **(!) MAKE SURE TO AVOID THE TRAILING SLASH IN `<FOLDER>`**.
