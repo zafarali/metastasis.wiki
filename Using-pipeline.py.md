@@ -62,7 +62,7 @@ Each strategy has the following:
 ```json
 {
 "method": "circle|ellipse|rectangle|square|polygon",
-"method_parameters": {} #parameters as defined by the above methods function calls in PostProcess.sample_*
+"method_parameters": {} #parameters as defined by the above methods function calls in PostProcess.sample_*,
 "save":[ "tumor_plot", "1D_plots", "2D_plots", "counter_pickles", "analysis_pickles" ],
 "2D_methodology":["shells", "adjacent"]
 }
