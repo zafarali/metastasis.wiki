@@ -6,6 +6,17 @@
 ```
 `<INPUT FOLDER>` contains the files stated in [Requirements](#requirements). The `<OUTPUT FOLDER>` is an optional location to save the output. If not provided, `pipeline` will attempt to create a subdirectory within the `<INPUT FOLDER>`. **(!) In both cases you must NOT include the trailing slashes.**
 
+## Init
+
+To initialize default `specs.txt` and `sampling.json` run:
+
+```
+./pipeline init <FOLDER>
+```
+
+This will copy the default `sampling.json` and `specs.txt` templates stored in `./pipeline_templates/` to the `<FOLDER>`. **(!) MAKE SURE TO AVOID THE TRAILING SLASH IN `<FOLDER>`**.
+
+
 ## Requirements
 
 `<FOLDER_OF_SIMULATION>` must contain the following files:
@@ -118,12 +129,3 @@ Each strategy has the following:
 }
 ```
 
-## Init
-
-To initialize default `specs.txt` and `sampling.json` run:
-
-```
-./pipeline init <FOLDER>
-```
-
-This will copy the default `sampling.json` and `specs.txt` templates stored in `./pipeline_templates/` to the `<FOLDER>`. **(!) MAKE SURE TO AVOID THE TRAILING SLASH IN `<FOLDER>`**.
